@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para ti</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: #faf3e0; /* Beige suave */
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin: 0 0 12px 0;
+    }
+
+    .poema-container {
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .poema-container img {
+      width: 100%;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 1s forwards;
+    }
+
+    .poema-container img:nth-child(1) { animation-delay: 0.3s; }
+    .poema-container img:nth-child(2) { animation-delay: 0.6s; }
+    .poema-container img:nth-child(3) { animation-delay: 0.9s; }
+
+    @keyframes fadeIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Sección del “enlace casi oculto” */
+    .link-section {
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+      margin-top: 28px;
+    }
+
+    .link-section .prompt {
+      margin: 0 0 8px 0;
+      font-size: 0.95rem;
+      color: #111; /* negro para que se lea bien */
+    }
+
+    /* Fondo: #faf3e0 → usamos un tono un poco más oscuro para camuflar */
+    .stealth-link {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.95rem;
+      color: #e4d7b9;           /* casi el fondo, pero un pelín más oscuro */
+      padding: 4px 8px;
+      border-radius: 6px;
+      transition: color .2s ease, background-color .2s ease, text-shadow .2s ease;
+    }
+    .stealth-link:focus,
+    .stealth-link:hover {
+      color: #cdbf9e;           /* un poco más visible al pasar el mouse */
+      background-color: rgba(0,0,0,0.03);
+      text-shadow: 0 0 1px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>Para ti...</h1>
+  <h1>Pour toi...</h1>
+
+  <div class="poema-container">
+    <img src="poema 1.png" alt="Poema Parte 1">
+    <img src="poema 2.png" alt="Poema Parte 2">
+    <!-- Agrega más si tienes más partes -->
+  </div>
+
+  <div class="link-section">
+    <p class="prompt">Pst, hey, there is a link below, click on it</p>
+    <!-- Lleva a la subpágina del QR -->
+    <a class="stealth-link" href="qr.html">Haz click aquí</a>
+  </div>
+</body>
+</html>

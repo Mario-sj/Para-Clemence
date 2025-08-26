@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tu sorpresa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: #faf3e0; /* mismo fondo para coherencia */
+      color: #333;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+    .wrap {
+      max-width: 700px;
+      width: 100%;
+      text-align: center;
+    }
+    h2 {
+      margin: 0 0 14px 0;
+      font-weight: 600;
+    }
+    .qr {
+      display: inline-block;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+      transition: transform .15s ease;
+    }
+    .qr:hover { transform: scale(1.01); }
+    .qr img {
+      display: block;
+      width: min(70vw, 360px);
+      height: auto;
+    }
+    p {
+      margin: 14px 0 0 0;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+    .back {
+      margin-top: 18px;
+      font-size: .95rem;
+    }
+    .back a {
+      color: #7a6f55;
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 6px;
+      transition: background-color .2s ease;
+    }
+    .back a:hover { background-color: rgba(0,0,0,0.05); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- Haz que TODO el QR sea clicable hacia el video -->
+    <!-- Reemplaza VIDEO_URL por el enlace de YouTube (u otro) -->
+    <a class="qr" href="https://youtu.be/F4FVx3ZCgiE" target="_blank" rel="noopener">
+      <!-- Reemplaza src="qr.png" por la ruta/URL de tu imagen QR (puede ser de Discord) -->
+      <img src="qr.png" alt="Código QR hacia tu sorpresa" title="Pulsa aquí si no puedes escanear"/>
+    </a>
+
+    <p>Escanéalo. Si no puedes, simplemente dale al QR para que te lleve al enlace.</p>
+    <p>Scannez-le. Si vous n'y parvenez pas, appuyez simplement sur le code QR pour accéder au lien.</p>
+
+    <div class="back">
+      <a href="index.html" aria-label="Volver">← Volver</a>
+    </div>
+  </div>
+</body>
+</html>
